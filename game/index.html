@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Market Showdown — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<header id="topbar">
+  <div id="brand"><span class="lantern-dot"></span> Night Market Showdown <span class="brand-sub">夜市牌局</span></div>
+  <div id="run-stats">
+    <span id="stat-hp" class="stat" title="Health">❤ <b id="hp-num">70/70</b></span>
+    <span id="stat-gold" class="stat" title="Gold">🪙 <b id="gold-num">60</b></span>
+    <span id="stat-floor" class="stat" title="Stall row">🏮 <b id="floor-num">Row 1</b></span>
+    <button id="btn-deck" class="bar-btn" title="View your deck (D)">🂡 Deck <b id="deck-num">10</b></button>
+    <button id="btn-help" class="bar-btn" title="How to play (H)">? Rules</button>
+    <button id="btn-mute" class="bar-btn" title="Toggle sound (M)">🔊</button>
+  </div>
+</header>
+<main id="stage"></main>
+<footer id="hintbar">Mouse: click cards &amp; stalls &nbsp;·&nbsp; Keys: <b>1–9</b> play card, <b>Space</b> end turn, <b>D</b> deck, <b>H</b> rules, <b>M</b> mute, <b>Esc</b> close</footer>
+<div id="overlay" hidden></div>
+<div id="toast" hidden></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
